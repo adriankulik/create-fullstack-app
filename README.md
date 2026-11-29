@@ -33,7 +33,7 @@ You will be prompted to choose a project name, your preferred frontend, and back
   - Next.js (v16.4.6)
   - Angular (v22.3.0) - _Configured with Zone.js_
   - Vue (v3.5.46)
-  - Svelte (v5.59.1)
+  - Svelte (v5.59.2)
 - **Backend Options**:
   - FastAPI (v0.141.1)
   - Flask (v3.1.3)
