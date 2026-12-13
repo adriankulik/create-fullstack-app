@@ -30,14 +30,14 @@ You will be prompted to choose a project name, your preferred frontend, and back
 ## Features
 
 - **Frontend Options**:
-  - Next.js (v16.5.0)
-  - Angular (v22.3.2) - _Configured with Zone.js_
+  - Next.js (v16.5.1)
+  - Angular (v22.3.3) - _Configured with Zone.js_
   - Vue (v3.5.47)
-  - Svelte (v5.60.2)
+  - Svelte (v5.61.0)
 - **Backend Options**:
   - FastAPI (v0.141.1)
   - Flask (v3.1.3)
-  - .NET (v10.0.15)
+  - .NET (v10.0.16)
   - Node.js Express (v5.3.0)
 - **Database**: PostgreSQL (v15) configured via `docker-compose`. Tooling includes:
   - **Migrations**: Alembic (v1.20.1), SQLAlchemy (v2.1.10), and Psycopg2 (v2.9.13) are used universally for database migrations across all frameworks.

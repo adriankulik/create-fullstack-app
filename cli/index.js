@@ -61,9 +61,9 @@ async function main() {
       name: "frontend",
       message: "Which frontend framework would you like to use?",
       choices: [
-        { title: "Next.js (v16.5.0)", value: "nextjs", description: "React framework" },
+        { title: "Next.js (v16.5.1)", value: "nextjs", description: "React framework" },
         {
-          title: "Angular (v22.3.2)",
+          title: "Angular (v22.3.3)",
           value: "angular",
           description: "Enterprise-grade platform",
         },
@@ -73,7 +73,7 @@ async function main() {
           description: "Progressive JavaScript framework",
         },
         {
-          title: "Svelte (v5.60.2)",
+          title: "Svelte (v5.61.0)",
           value: "svelte",
           description: "Cybernetically enhanced web apps",
         },
@@ -99,7 +99,7 @@ async function main() {
           description: "Lightweight Python WSGI web application framework",
         },
         {
-          title: ".NET (v10.0.15)",
+          title: ".NET (v10.0.16)",
           value: "dotnet",
           description: "Robust, C#, high-performance framework by Microsoft",
         },
