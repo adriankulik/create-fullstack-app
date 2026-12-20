@@ -61,19 +61,19 @@ async function main() {
       name: "frontend",
       message: "Which frontend framework would you like to use?",
       choices: [
-        { title: "Next.js (v16.5.1)", value: "nextjs", description: "React framework" },
+        { title: "Next.js (v16.5.3)", value: "nextjs", description: "React framework" },
         {
-          title: "Angular (v22.3.3)",
+          title: "Angular (v22.3.4)",
           value: "angular",
           description: "Enterprise-grade platform",
         },
         {
-          title: "Vue (v3.5.47)",
+          title: "Vue (v3.5.48)",
           value: "vue",
           description: "Progressive JavaScript framework",
         },
         {
-          title: "Svelte (v5.61.0)",
+          title: "Svelte (v5.62.0)",
           value: "svelte",
           description: "Cybernetically enhanced web apps",
         },
