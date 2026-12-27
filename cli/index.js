@@ -73,7 +73,7 @@ async function main() {
           description: "Progressive JavaScript framework",
         },
         {
-          title: "Svelte (v5.62.0)",
+          title: "Svelte (v5.63.0)",
           value: "svelte",
           description: "Cybernetically enhanced web apps",
         },
